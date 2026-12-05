@@ -35,6 +35,14 @@ th{background:var(--navy);color:#fff}
 .faq-item .q{font-weight:800;color:var(--navy)}
 .faq-item .a{margin-top:6px;color:#333a4d}
 img.calendar{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
-footer{background:var(--navy);color:#aeb8d4;text-align:center;padding:22px 14px;font-size:12.5px}
-footer .fname{color:#fff;font-weight:800}
+footer{background:var(--navy);color:#aeb8d4;padding:32px 18px 0;font-size:13.5px}
+.foot-inner{max-width:960px;margin:0 auto;display:grid;grid-template-columns:1.2fr .7fr 1.2fr;gap:22px}
+@media(max-width:640px){.foot-inner{grid-template-columns:1fr}}
+.foot-name{font-family:"Barlow Condensed","Hiragino Sans",sans-serif;font-weight:800;font-size:27px;color:#fff;letter-spacing:.04em;line-height:1.1}
+.foot-name .three{color:var(--red)}
+.foot-brand p{margin-top:8px}
+.foot-nav a{display:block;color:#dbe2f2;text-decoration:none;padding:3px 0;font-weight:700}
+.foot-info p{margin-bottom:10px}
+.foot-info a{color:#fff}
+.foot-bottom{max-width:960px;margin:24px auto 0;border-top:1px solid #26366b;padding:14px 0;text-align:center;font-size:12px;color:#8fa0c8}
 small.note{color:#6a7186}
