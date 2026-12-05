@@ -1,0 +1,40 @@
+:root{--navy:#0d1b3e;--navy2:#12255a;--red:#e63946;--ink:#10131a;--paper:#f6f5f1;--line:#e3e0d8}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;background:var(--paper);color:var(--ink);line-height:1.75;font-size:15.5px}
+a{color:inherit}
+.site-header{background:#fff;border-bottom:3px solid transparent;border-image:linear-gradient(90deg,var(--red),var(--navy)) 1}
+.site-header .inner{max-width:960px;margin:0 auto;padding:14px 18px;display:flex;align-items:center;gap:12px}
+.site-header img{height:54px;width:auto}
+.school-name{font-family:"Barlow Condensed","Hiragino Sans",sans-serif;font-weight:800;font-size:27px;letter-spacing:.04em;color:var(--navy);line-height:1.05}
+.school-name .three{color:var(--red)}
+.school-sub{font-size:10.5px;letter-spacing:.34em;color:#5a6274;font-weight:700}
+.main-nav{background:var(--navy)}
+.main-nav .inner{max-width:960px;margin:0 auto;padding:0 10px;display:flex;flex-wrap:wrap}
+.main-nav a{color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 13px;display:block}
+.main-nav a.current{background:var(--red)}
+main{max-width:960px;margin:0 auto;padding:26px 18px 44px}
+h1.page-title{font-size:24px;font-weight:800;color:var(--navy);margin-bottom:6px}
+.page-lead{color:#4a5064;margin-bottom:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px;margin-bottom:16px}
+.card h2{font-size:18px;color:var(--navy);border-left:5px solid var(--red);padding-left:10px;margin-bottom:10px}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;font-size:14.5px}
+th{background:var(--navy);color:#fff}
+.btn{display:block;text-align:center;background:var(--red);color:#fff;font-weight:800;text-decoration:none;border-radius:10px;padding:15px;margin:18px 0;font-size:16.5px}
+.btn.line{background:#06c755}
+.hero{background:var(--navy);color:#fff;border-radius:12px;padding:28px 22px;margin-bottom:18px}
+.hero .catch{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:31px;line-height:1.25;letter-spacing:.02em}
+.hero .catch .three{color:var(--red)}
+.hero p{margin-top:10px;color:#cfd6ea}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.grid a.card{text-decoration:none;margin-bottom:0}
+.grid .card h2{margin-bottom:4px}
+.grid .card p{color:#4a5064;font-size:14px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:10px;margin-bottom:10px;padding:16px 18px}
+.faq-item .q{font-weight:800;color:var(--navy)}
+.faq-item .a{margin-top:6px;color:#333a4d}
+img.calendar{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
+footer{background:var(--navy);color:#aeb8d4;text-align:center;padding:22px 14px;font-size:12.5px}
+footer .fname{color:#fff;font-weight:800}
+small.note{color:#6a7186}
